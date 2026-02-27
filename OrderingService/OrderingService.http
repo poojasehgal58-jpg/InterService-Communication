@@ -1,0 +1,98 @@
+﻿
+# Here we are giving the ocelot url to hit for testing the ordering service api
+@OrderingService_HostAddress = http://localhost:5000 
+
+GET {{OrderingService_HostAddress}}/api/customers
+
+###
+
+POST {{OrderingService_HostAddress}}/orders
+Content-Type: application/json
+
+{
+ "aid":4,
+ "tid":20
+}
+
+###
+
+POST {{OrderingService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  //Order
+}
+
+###
+
+POST {{OrderingService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  //Order
+}
+
+###
+
+POST {{OrderingService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  //Order
+}
+
+###
+
+POST {{OrderingService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  //Order
+}
+
+###
+
+POST {{OrderingService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  //Order
+}
+
+###
+
+POST {{OrderingService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  //Order
+}
+
+###
+
+POST {{OrderingService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  //Order
+}
+
+###
+
+POST {{OrderingService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  //Order
+}
+
+###
+
+POST {{OrderingService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  //Order
+}
+
+###
